@@ -1,0 +1,17 @@
+# Not part of this repo (separate independent exercise)
+/03_mnist/
+
+# Third-party repo (Cornell-RL/active_CB), kept on disk but excluded from version control
+/01_bandit/archive/active_CB/
+
+# Large data / model files — kept on disk but excluded from version control
+/02_human_preference/data/
+/02_human_preference/archive/bert2bert/
+/02_human_preference/results/models/
+
+# General
+__pycache__/
+*.pyc
+.DS_Store
+*.pth
+*.zip
